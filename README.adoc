@@ -16,6 +16,7 @@ A collection of AsciiDoc tools
 * https://github.com/llaville/asciidoc-bootstrap-backend[AsciiDoc Bootstrap] - An AsciiDoc backend that renders the AsciiDoc source as HTML5 in the style of Bootstrap
 * http://espadrine.github.io/AsciiDocBox/[AsciiDocBox] - A Web based AsciiDoc editor
 * https://github.com/rahmanusta/AsciidocFX[AsciidocFX] - JavaFX based Asciidoc Editor
+* https://asciilore.com/en[AsciiLore] - Local desktop companion for AsciiDoc and Antora (visual nav.adoc editor, cross-reference validation, impact graph, live preview, and bundled HTML, PDF & EPUB builds)
 * https://github.com/asciidoctor/atom-asciidoc-preview[Atom Editor]
 * https://github.com/asciidoctor/atom-language-asciidoc[Atom Language]
 * https://github.com/asciidoctor/brackets-asciidoc-preview[Brackets Editor]
@@ -80,6 +81,7 @@ Other resources, like cheatsheets, tutorials, etc.
 * https://github.com/neo4j-contrib/developer-resources[Neo4j Developer Documentation] 
 * https://www.adoc-studio.app/blog/asciidoc-guide[AsciiDoc Guide]
 * https://www.adoc-studio.app/downloads/templates/asciidoc-cheat-sheet[One Pager - AsciiDoc Syntax Reference]
+* https://asciilore.com/en/blog/learn-asciidoc[Learn AsciiDoc] - Free interactive 6-part browser course with live preview and exercises
 
 
 == Experiences
