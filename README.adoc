@@ -46,6 +46,7 @@ A collection of AsciiDoc tools
 * https://github.com/mattneub/AsciiDoc-TextMate-2.tmbundle[Better TextMate Bundle]
 * https://github.com/zuckschwerdt/asciidoc.tmbundle[TextMate Bundle]
 * https://bimlas.gitlab.io/tw5-asciidoctor/[TiddlyWiki plugin]
+* https://github.com/huber-and/tiptap-asciidoc[tiptap-asciidoc] - Visual AsciiDoc editing for Tiptap/ProseMirror that keeps unchanged blocks byte for byte
 * http://www.compileonline.com/try_asciidoc_online.php[Try Asciidoc online]
 * http://www.methods.co.nz/asciidoc/chunked/ape.html[Vim support]
 * https://marketplace.visualstudio.com/items?itemName=asciidoctor.asciidoctor-vscode[Visual Studio Code AsciiDoc extension]
