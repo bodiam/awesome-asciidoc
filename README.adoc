@@ -12,6 +12,7 @@ A collection of AsciiDoc tools
 
 * https://plugins.jetbrains.com/plugin/30142-asciidoc-pro[AsciiDoc Pro] - up to date plugin to support AsciiDoc in IntelliJ and other Jetbrains products
 * https://www.adoc-studio.app[adoc Studio - AsciiDoc for Mac, iPad & iPhone]
+* https://github.com/huber-and/antora-studio[Antora Studio] - Open-source desktop app (macOS, Windows, Linux) to read and edit Antora documentation projects: playbook-driven navigation, live preview through Antora's own pipeline without a site build, source and visual editor
 * https://asciidocalive.docswriter.com/[Asciidoc Alive] - An open-source web based AsciiDoc editor
 * https://github.com/llaville/asciidoc-bootstrap-backend[AsciiDoc Bootstrap] - An AsciiDoc backend that renders the AsciiDoc source as HTML5 in the style of Bootstrap
 * http://espadrine.github.io/AsciiDocBox/[AsciiDocBox] - A Web based AsciiDoc editor
@@ -25,6 +26,7 @@ A collection of AsciiDoc tools
 * http://houqp.github.io/asciidoc-deckjs/[Deck.js]
 * http://gist.asciidoctor.org/[DocGist] - AsciiDoc to HTML proxy
 * https://github.com/l3nz/dockbooker[Dockbooker] - Create multi-format eBooks from the command line using Docker
+* https://github.com/huber-and/docs-publisher[Docs Publisher] - Maven plugin, CLI and Java library that publish Antora/AsciiDoc documentation to Confluence Cloud or XWiki (navigation becomes the page tree, internal links and diagrams are kept, unchanged pages are left untouched)
 * https://github.com/asciidoctor/asciidoctor-backends[DZSlides]
 * https://dl.bintray.com/de-jcup/asciidoctoreditor[Eclipse Plugin]
 * http://www.emacswiki.org/AsciiDoc[Emacs Plugin]
