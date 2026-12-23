@@ -39,6 +39,7 @@ A collection of AsciiDoc tools
 * https://github.com/FooBarWidget/mizuho[Mizuho] - documentation formatting tool
 * https://plugins.jetbrains.com/plugin/7391[IntelliJ Plugin]
 * https://github.com/neo4j-contrib/asciidoc-slides[Neo4J]
+* https://github.com/plandalf/antora-plandalf-extension[Plandalf for Antora] - Block macros that add a buy button, checkout or countdown timer to Antora pages (needs a Plandalf account)
 * http://wildfly-mgreau.rhcloud.com/ad-editor/[Realtime Collaborative Asciidoc Editor] - http://mgreau.com/slides/websocket-asciidoctor/DevNation2014/slides.html[Slides]
 * https://github.com/asciidoctor/asciidoctor-reveal.js[Reveal.js]
 * https://github.com/chevdor/sql2asciidoc[SQL to AsciiDoc] - NodeJS database documentation generator
