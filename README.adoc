@@ -29,6 +29,7 @@ A collection of AsciiDoc tools
 * https://dl.bintray.com/de-jcup/asciidoctoreditor[Eclipse Plugin]
 * http://www.emacswiki.org/AsciiDoc[Emacs Plugin]
 * https://github.com/asciidoctor/asciidoctor-firefox-addon[Firefox Addon]
+* https://www.foliapad.com/asciidoc-mac[Folia for Mac] - Edit AsciiDoc files in place on macOS with inline previews of tables, checklists, and admonitions
 * https://github.com/asciidoctor/asciidoctor-gradle-plugin[Gradle plugin]
 * https://github.com/kenliu/grails-asciidoc[Grails]
 * https://github.com/asciidoctor/jekyll-asciidoc[Jekyll]
